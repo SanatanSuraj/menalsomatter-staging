@@ -54,8 +54,8 @@ export default function About() {
               Community Voices
             </h2>
             <p>
-              "MenAlsoMatter helped me find support and share my story."<br />
-              "The resources and community have made a real difference in my life."
+              &ldquo;MenAlsoMatter helped me find support and share my story.&rdquo;<br />
+              &ldquo;The resources and community have made a real difference in my life.&rdquo;
             </p>
           </section>
           <section className="mb-6 text-gray-700 text-center">
