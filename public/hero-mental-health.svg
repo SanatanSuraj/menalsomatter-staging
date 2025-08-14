@@ -1,0 +1,30 @@
+<svg width="400" height="250" viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="200" cy="125" r="100" fill="#E0F2FE" opacity="0.3"/>
+  
+  <!-- Brain icon -->
+  <path d="M160 80 Q200 60 240 80 Q260 100 240 120 Q200 140 160 120 Q140 100 160 80" 
+        fill="#1E3A8A" stroke="#1E3A8A" stroke-width="2"/>
+  <path d="M150 90 Q180 75 200 85 Q220 95 200 105 Q180 115 150 100" 
+        fill="#14B8A6" stroke="#14B8A6" stroke-width="1.5"/>
+  
+  <!-- Heart symbol -->
+  <path d="M180 160 Q200 140 220 160 Q220 180 200 200 Q180 180 180 160" 
+        fill="#EF4444" stroke="#EF4444" stroke-width="2"/>
+  
+  <!-- Support hands -->
+  <path d="M120 180 Q140 160 160 180 Q160 200 140 220 Q120 200 120 180" 
+        fill="#10B981" stroke="#10B981" stroke-width="2"/>
+  <path d="M240 180 Q260 160 280 180 Q280 200 260 220 Q240 200 240 180" 
+        fill="#10B981" stroke="#10B981" stroke-width="2"/>
+  
+  <!-- Connection lines -->
+  <line x1="200" y1="120" x2="200" y2="160" stroke="#1E3A8A" stroke-width="2" opacity="0.6"/>
+  <line x1="160" y1="200" x2="200" y2="200" stroke="#1E3A8A" stroke-width="2" opacity="0.6"/>
+  <line x1="240" y1="200" x2="200" y2="200" stroke="#1E3A8A" stroke-width="2" opacity="0.6"/>
+  
+  <!-- Small decorative elements -->
+  <circle cx="120" cy="100" r="3" fill="#14B8A6"/>
+  <circle cx="280" cy="100" r="3" fill="#14B8A6"/>
+  <circle cx="200" cy="60" r="3" fill="#14B8A6"/>
+</svg>
